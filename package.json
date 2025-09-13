@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  },
+  "name": "projeto_loja_doces",
+  "version": "1.0.0",
+  "typer": "module",
+  "main": "Calculadora.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlanCosta976/Projeto_loja_doces.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AlanCosta976/Projeto_loja_doces/issues"
+  },
+  "homepage": "https://github.com/AlanCosta976/Projeto_loja_doces#readme"
+}
